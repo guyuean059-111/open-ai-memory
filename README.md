@@ -7,9 +7,9 @@ sessions - the same persistent, searchable memory. Store what you learn
 once, recall it anywhere. **Local-first, model-agnostic, zero runtime
 dependencies.**
 
-![CI](https://img.shields.io/github/actions/workflow/status/your-github-username/open-ai-memory/ci.yml?branch=main&label=CI)
+![CI](https://img.shields.io/github/actions/workflow/status/guyuean059-111/open-ai-memory/ci.yml?branch=main&label=CI)
 ![Python](https://img.shields.io/badge/python-3.9%2B-blue)
-![License](https://img.shields.io/github/license/your-github-username/open-ai-memory)
+![License](https://img.shields.io/github/license/guyuean059-111/open-ai-memory)
 ![PyPI](https://img.shields.io/pypi/v/oaim)
 
 ---
