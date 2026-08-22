@@ -12,6 +12,8 @@ dependencies.**
 ![License](https://img.shields.io/github/license/guyuean059-111/open-ai-memory)
 ![PyPI](https://img.shields.io/pypi/v/oaim)
 
+**English** | [简体中文](README.zh-CN.md)
+
 ---
 
 ## Why
